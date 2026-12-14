@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antica Trattoria Cles</title>
+<script>document.documentElement.classList.add('js')</script>
+<meta name="claude:search" content="Sito web di un piccolo albergo con ristorante e bar nel centro storico di Cles, in Val di Non (Trentino). Si sfogliano i piatti, il menù trentino con i prezzi, le camere, il giardino, le recensioni degli ospiti e una guida ai dintorni per stagione. Grande foto della sala con la stufa in maiolica verde, bande verde bosco e accenti rosso mela, adatto al telefono.">
+<meta name="description" content="Antica Trattoria Cles: ristorante, albergo e bar in Via Roma 13, nel centro storico di Cles, Val di Non. Cucina trentina, camere comode, giardino interno.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,50..100&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbfaf6;--paper2:#f1eee6;--ink:#16201a;--mute:#56615a;--line:#dcd8cc;--card:#fff}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--paper:light-dark(#fbfaf6,#0f1612);--paper2:light-dark(#f1eee6,#16201a);--ink:light-dark(#16201a,#eef0ea);--mute:light-dark(#56615a,#a9b3ab);--line:light-dark(#dcd8cc,#2a362e);--card:light-dark(#fff,#18231c)}}
+:root{--g:#0b3a25;--g2:#055c35;--red:#d22d3c;--wood:#c79a63;--paper:light-dark(#fbfaf6,#0f1612);--paper2:light-dark(#f1eee6,#16201a);--ink:light-dark(#16201a,#eef0ea);--mute:light-dark(#56615a,#a9b3ab);--line:light-dark(#dcd8cc,#2a362e);--card:light-dark(#fff,#18231c);--disp:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}h1,h2,h3{font-family:var(--disp);font-variation-settings:"SOFT" 100;line-height:1.05;margin:0;font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(34px,6vw,60px)}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 15px var(--body);transition:transform .25s,background .25s}.btn:hover{transform:translateY(-2px)}
+.b-red{background:var(--red);color:#fff}.b-w{background:#fff;color:var(--g)}.b-o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
+.kick{font-weight:700;font-size:14px;color:var(--red);margin:0 0 14px;display:flex;align-items:center;gap:10px}.kick::before{content:"";width:28px;height:2px;background:currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);color:#fff;transition:background .4s,padding .4s,box-shadow .4s}
+.nav.s{background:rgba(9,40,26,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-block:8px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.nav .lg img{height:54px;width:auto;transition:height .4s}.nav.s .lg img{height:44px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}.nav ul a{text-decoration:none;opacity:.9}.nav ul a:hover{opacity:1;color:#ffd3d7}
+.nav .r{display:flex;gap:10px;align-items:center}.nav .tel{font-weight:700;text-decoration:none;font-size:15px}
+.burg{display:none;padding-top:15px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+.burg span{display:block;width:18px;height:2px;background:#fff;margin:4px auto;transition:.3s}
+.sheet{position:fixed;inset:0;z-index:60;background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:40px 28px;transform:translateY(-100%);transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.sheet.o,.sheet:target{transform:none}.sheet a{font-family:var(--disp);font-size:clamp(36px,10vw,56px);text-decoration:none;line-height:1.25;display:block}
+.sheet .x{position:absolute;top:16px;right:16px}.sheet small{display:block;margin-top:30px;opacity:.75;font-size:15px}
+@media(max-width:940px){.nav ul,.nav .tel,.nav .r .btn{display:none}.burg{display:block}}
+</style>
+<nav class="nav" id="nav" aria-label="Principale">
+  <a class="lg" href="#top" aria-label="Antica Trattoria, torna su"><img src="logo-white.png" alt="Antica Trattoria" width="560" height="371"></a>
+  <ul><li><a href="#cucina">Cucina</a></li><li><a href="#menu">La cucina</a></li><li><a href="#camere">Camere</a></li><li><a href="#giardino">Bar e giardino</a></li><li><a href="#dintorni">Val di Non</a></li><li><a href="#contatti">Contatti</a></li></ul>
+  <div class="r"><a class="tel" href="tel:+390463600169">0463 600169</a><a class="btn b-red" href="#contatti">Prenota</a><a class="burg" id="burg" href="#sheet" aria-label="Apri il menù"><span></span><span></span><span></span></a></div>
+</nav>
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a class="burg x" id="close" href="#top" aria-label="Chiudi il menù" style="display:block;padding-top:13px"><span style="transform:translateY(6px) rotate(45deg)"></span><span style="opacity:0"></span><span style="transform:translateY(-6px) rotate(-45deg)"></span></a>
+  <a href="#cucina">Cucina</a><a href="#menu">La cucina</a><a href="#camere">Camere</a><a href="#giardino">Bar e giardino</a><a href="#dintorni">Val di Non</a><a href="#contatti">Contatti</a>
+  <small>Via Roma 13, Cles · 0463 600169</small>
+</div>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;color:#fff;overflow:hidden;background:var(--g)}
+.hero .bg{position:absolute;inset:0;background:url(sala.jpg) center/cover;animation:kb 22s ease-out both;transform-origin:60% 40%}
+@keyframes kb{from{transform:scale(1.18)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,30,19,.55) 0%,rgba(6,30,19,.05) 30%,rgba(6,30,19,.35) 55%,rgba(6,30,19,.94) 100%)}
+.hero .wrap{width:100%}.hero .in{position:relative;z-index:2;padding:130px clamp(18px,4vw,40px) 34px}
+.hero h1{font-size:clamp(46px,min(9.5vw,12vh),128px);font-weight:600;line-height:.95;max-width:12ch}
+.hero h1 span{display:block;overflow:hidden}.hero h1 span i{display:block;font-style:normal;animation:up 1.2s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 span:nth-child(2) i{animation-delay:.15s;color:#ffd0d4;font-style:italic;font-weight:500}.hero h1 span:nth-child(3) i{animation-delay:.3s}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.hero p.lead{font-size:clamp(17px,2vw,21px);max-width:540px;margin:22px 0 26px}.js .hero p.lead{animation:fd 1s .7s both}
+@keyframes fd{from{opacity:0;transform:translateY(14px)}to{opacity:.95;transform:none}}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}.js .hero .cta{animation:fd 1s .9s both}
+.score{display:inline-flex;align-items:center;gap:12px;margin-bottom:22px;padding:8px 16px 8px 8px;border-radius:99px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:600}.js .score{animation:fd 1s .5s both}
+.score b{background:#fff;color:var(--g);border-radius:99px;padding:5px 11px;font-size:15px}
+.doors{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:28px}
+.door{position:relative;display:flex;align-items:flex-end;min-height:118px;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;padding:14px 16px;isolation:isolate}.js .door{animation:fd .9s both}
+.door:nth-child(1){animation-delay:1.05s}.door:nth-child(2){animation-delay:1.15s}.door:nth-child(3){animation-delay:1.25s}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s}.door::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,.05))}
+.door:hover img{transform:scale(1.08)}.door b{font-family:var(--disp);font-size:22px;font-weight:600;display:block;line-height:1.1}.door small{opacity:.85;font-size:13px}
+.door .ar{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:background .3s}.door:hover .ar{background:var(--red)}
+@media(max-width:700px){.hero::after{background:linear-gradient(180deg,rgba(6,30,19,.6) 0%,rgba(6,30,19,.45) 35%,rgba(6,30,19,.7) 60%,rgba(6,30,19,.96) 100%)}.doors{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.door:first-child{grid-column:1/-1}.door{min-height:96px}.hero .in{padding-top:110px}}
+</style>
+<header class="hero" id="top">
+  <div class="bg" role="img" aria-label="La sala da pranzo con la grande stufa in maiolica verde"></div>
+  <div class="wrap in">
+    <div class="score"><b>8,1</b> Ottimo su Booking.com · 503 recensioni · posizione 9,2</div>
+    <h1><span><i>Si mangia,</i></span><span><i>si dorme,</i></span><span><i>si sta bene.</i></span></h1>
+    <p class="lead">Ristorante, albergo e bar nel centro storico di Cles, in Val di Non. Un piccolo e accogliente hotel dove qualità e simpatia sono di casa.</p>
+    <div class="cta"><a class="btn b-red" href="#contatti">Prenota un tavolo</a><a class="btn b-o" href="#camere">Vedi le camere</a></div>
+  </div>
+  <div class="wrap doors">
+    <a class="door" href="#cucina"><img src="scampi.jpg" alt=""><span class="ar">↓</span><span><b>Trattoria</b><small>Cucina trentina, pranzo e cena</small></span></a>
+    <a class="door" href="#camere"><img src="camera1.jpg" alt=""><span class="ar">↓</span><span><b>Camere</b><small>Albergo 3 stelle</small></span></a>
+    <a class="door" href="#giardino"><img src="giardino.jpg" alt=""><span class="ar">↓</span><span><b>Bar e giardino</b><small>Caffè, aperitivi, feste</small></span></a>
+  </div>
+</header>
+
+<style>
+.tick{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--disp);font-size:clamp(22px,3vw,32px);font-style:italic}
+.tick div{display:inline-flex;gap:38px;padding-right:38px;animation:mq 38s linear infinite}.tick span::after{content:"✻";margin-left:38px;font-style:normal;opacity:.6}
+@keyframes mq{to{transform:translateX(-100%)}}
+</style>
+<div class="tick" aria-hidden="true"><div><span>Canederli</span><span>Strudel di mele della casa</span><span>Teroldego Rotaliano</span><span>Polenta di Storo</span><span>Nosiola</span><span>Speck e mortandela</span><span>Trentingrana</span><span>Mela della Val di Non</span></div><div><span>Canederli</span><span>Strudel di mele della casa</span><span>Teroldego Rotaliano</span><span>Polenta di Storo</span><span>Nosiola</span><span>Speck e mortandela</span><span>Trentingrana</span><span>Mela della Val di Non</span></div></div>
+
+<style>
+.intro{padding:clamp(80px,12vw,150px) 0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.intro p{font-size:18px;color:var(--mute);max-width:56ch}.intro .big{font-family:var(--disp);font-size:clamp(28px,3.6vw,42px);line-height:1.18;color:var(--ink);font-weight:500;margin:0 0 22px}
+.intro .big em{color:var(--g2);font-style:italic}:root[data-theme=dark] .intro .big em{color:#7fd3a3}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .intro .big em{color:#7fd3a3}}
+.collage{position:relative;aspect-ratio:1/1.05}
+.collage img{position:absolute;border-radius:20px;object-fit:cover;box-shadow:0 30px 60px -20px rgba(0,0,0,.35)}
+.collage .a{inset:0 22% 18% 0;width:78%;height:82%}.collage .b{right:0;bottom:0;width:48%;height:58%;border:6px solid var(--paper)}
+.stamp{position:absolute;left:-14px;bottom:6%;width:120px;height:120px;border-radius:50%;background:var(--g2);color:#fff;display:grid;place-items:center;text-align:center;font-weight:700;font-size:12px;line-height:1.2;animation:spin 24s linear infinite}
+.stamp b{font-family:var(--disp);font-size:30px;display:block}@keyframes spin{to{transform:rotate(360deg)}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:2px solid var(--ink);padding-top:10px}.facts b{font-family:var(--disp);font-size:30px;display:block;color:var(--ink)}.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}.collage{max-width:520px}}
+</style>
+<section class="wrap intro">
+  <div class="rv">
+    <p class="kick">Via Roma 13, Cles</p>
+    <p class="big">Una trattoria con le camere sopra, affacciata sulla piazza del paese. Si arriva per un piatto di <em>canederli</em> e si resta per la notte.</p>
+    <p>Siamo nel cuore di Cles, capoluogo della Val di Non, a pochi passi da Palazzo Assessorile e dalla chiesa di Santa Maria Assunta. Qui trovate una cucina che segue le stagioni, camere pulite e tranquille, un bar per il caffè e l'aperitivo e un giardino interno per le serate d'estate.</p>
+    <div class="facts"><div><b>3</b><span>stelle, nel centro storico</span></div><div><b>9,0</b><span>voto allo staff su Booking.com</span></div><div><b>653 m</b><span>di quota, sopra il lago di Santa Giustina</span></div></div>
+  </div>
+  <div class="collage rv"><img class="a" src="insegna.jpg" alt="L'insegna dell'Antica Trattoria sulla piazza di Cles" loading="lazy"><img class="b" src="facciata.jpg" alt="La facciata dell'albergo in centro storico" loading="lazy"><div class="stamp"><span><b>Cles</b>Val di Non<br>Trentino</span></div></div>
+</section>
+
+<style>
+.dish{background:var(--g);color:#fff;padding:clamp(80px,10vw,130px) 0 clamp(60px,8vw,100px);overflow:hidden}
+.dish .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}.dish .hd p{max-width:440px;opacity:.82;margin:0}
+.dish .kick{color:#ffb4bb}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:clamp(18px,4vw,40px);padding:6px clamp(18px,4vw,40px) 24px;scrollbar-width:none;max-width:1320px;margin:0 auto}.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:0 0 clamp(250px,30vw,360px);margin:0;scroll-snap-align:start;cursor:zoom-in}
+.rail .ph{aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#123}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}.rail figure:hover img{transform:scale(1.06)}
+.rail figcaption{margin-top:12px;font-family:var(--disp);font-size:21px;line-height:1.2}.rail figcaption small{display:block;font-family:var(--body);font-size:13.5px;opacity:.7;margin-top:4px}
+.ctl{display:flex;gap:10px}.ctl button{width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:none;color:#fff;font-size:20px;cursor:pointer;transition:background .3s}.ctl button:hover{background:var(--red);border-color:var(--red)}
+.note{font-size:13px;opacity:.6;margin-top:6px}
+</style>
+<section class="dish" id="cucina">
+  <div class="wrap hd">
+    <div><p class="kick">La cucina</p><h2 class="rv">Dalla nostra cucina, così come arriva in tavola.</h2></div>
+    <div><p>Piatti della tradizione trentina accanto a menù di pesce e di carne nei fine settimana. Prodotti di qualità e una cucina pronta ad andare incontro a gusti ed esigenze, anche senza glutine.</p><div class="ctl" style="margin-top:18px"><button id="pv" aria-label="Piatto precedente">←</button><button id="nx" aria-label="Piatto successivo">→</button></div></div>
+  </div>
+  <div class="rail" id="rail"><figure data-cap="Spaghetti con scampi"><div class="ph"><img src="scampi.jpg" alt="Spaghetti con scampi" loading="lazy"></div><figcaption>Spaghetti con scampi<small>Dal menù di pesce del fine settimana</small></figcaption></figure><figure data-cap="Tartare di manzo"><div class="ph"><img src="tartare.jpg" alt="Tartare di manzo" loading="lazy"></div><figcaption>Tartare di manzo<small>Con pane tostato e funghi</small></figcaption></figure><figure data-cap="Spaghetti con gamberi e calamari"><div class="ph"><img src="gamberi.jpg" alt="Spaghetti con gamberi e calamari" loading="lazy"></div><figcaption>Spaghetti con gamberi e calamari</figcaption></figure><figure data-cap="Brasato con purè e spinaci"><div class="ph"><img src="brasato.jpg" alt="Brasato con purè e spinaci" loading="lazy"></div><figcaption>Brasato con purè e spinaci</figcaption></figure><figure data-cap="Spaghetti allo scoglio"><div class="ph"><img src="scoglio.jpg" alt="Spaghetti allo scoglio" loading="lazy"></div><figcaption>Spaghetti allo scoglio<small>Cozze, vongole e scampi</small></figcaption></figure><figure data-cap="Carpaccio con funghi"><div class="ph"><img src="carpaccio.jpg" alt="Carpaccio con funghi" loading="lazy"></div><figcaption>Carpaccio con funghi</figcaption></figure><figure data-cap="Astice"><div class="ph"><img src="astice.jpg" alt="Astice" loading="lazy"></div><figcaption>Astice<small>Per le occasioni speciali</small></figcaption></figure><figure data-cap="Il gran piatto di carni"><div class="ph"><img src="carni.jpg" alt="Il gran piatto di carni" loading="lazy"></div><figcaption>Il gran piatto di carni</figcaption></figure><figure data-cap="Cozze in bianco"><div class="ph"><img src="cozze.jpg" alt="Cozze in bianco" loading="lazy"></div><figcaption>Cozze in bianco<small>Con crostini</small></figcaption></figure></div>
+  <p class="wrap note">Foto pubblicate dalla trattoria sulla sua pagina Facebook. I piatti cambiano con le stagioni: chiedete quelli del giorno.</p>
+</section>
+
+<style>
+.menu{padding:clamp(80px,10vw,130px) 0;background:var(--paper2)}
+.menu .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:end;margin-bottom:40px}
+.menu .top p{font-size:18px;color:var(--mute);margin:0}
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pil div{background:var(--card);border-radius:24px;padding:26px 22px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.pil .n{font-family:var(--disp);font-size:44px;line-height:1;color:var(--red);font-weight:600}
+.pil h3{font-size:24px}.pil p{margin:0;color:var(--mute);font-size:15.5px}
+.pil small{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px;font-weight:600;color:var(--ink)}
+.ask{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--g);color:#fff;border-radius:24px;padding:24px clamp(20px,3vw,34px)}
+.ask p{margin:0;font-size:17px;max-width:60ch}.ask b{font-family:var(--disp);font-size:24px;display:block;font-weight:600}
+@media(max-width:1000px){.pil{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:820px){.menu .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.pil{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="top"><div><p class="kick">La nostra cucina</p><h2 class="rv">Trentina di radice, che cambia con le stagioni.</h2></div>
+      <p class="rv">Una cucina di casa e di valle: le ricette della tradizione trentina, gli ingredienti che arrivano dai prati, dai boschi e dalle malghe, e un menù che si rinnova a ogni stagione e per ogni festa. Senza dimenticare chi ha esigenze diverse: piatti senza glutine e senza lattosio su richiesta.</p></div>
+    <div class="pil" id="pil"><div class="rv"><h3>Tradizione</h3><p>Canederli, polenta di Storo, stinco al forno con crauti, gulash, strudel di mele fatto in casa: i piatti con cui si cresce in valle.</p><small>Il classico: canederli in brodo o al burro e salvia</small></div><div class="rv"><h3>Stagioni</h3><p>In primavera tarassaco, asparagi e aglio orsino; in autunno porcini e funghi di bosco; d'inverno selvaggina e piatti caldi.</p><small>La carta segue quello che offre il territorio</small></div><div class="rv"><h3>Malga e valle</h3><p>Speck, mortandela, Trentingrana, Casolet e formaggi di malga, con la mela della Val di Non anche nei piatti salati.</p><small>Il sapore del territorio</small></div><div class="rv"><h3>Fuori menù</h3><p>Nei fine settimana menù di pesce e di carne: spaghetti allo scoglio, tartare, tagliata di manzo. E menù speciali per Natale e Pasqua.</p><small>Da chiedere al tavolo o al telefono</small></div></div>
+    <div class="ask rv"><p><b>Il menù di oggi?</b>La carta cambia spesso, nei fine settimana arrivano i menù di pesce e di carne. Chiamateci e ve lo raccontiamo.</p><a class="btn b-w" href="tel:+390463600169">0463 600169</a></div>
+  </div>
+</section>
+
+<style>
+.stube{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:90vh;background:#0e2a1d;color:#fff}
+.stube .im{position:relative;overflow:hidden}.stube .im img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
+.stube .tx{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,7vw,100px)}
+.stube .tx p{opacity:.85;font-size:18px;max-width:48ch}.stube .kick{color:#ffb4bb}
+.wines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.wines div{border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 14px}.wines b{font-family:var(--disp);font-size:20px;display:block}.wines small{opacity:.7;font-size:13px}
+@media(max-width:820px){.stube{grid-template-columns:minmax(0,1fr)}.stube .im{height:62vh}}
+</style>
+<section class="stube">
+  <div class="im"><img id="px" src="stufa.jpg" alt="La stufa in maiolica verde al centro della sala" loading="lazy"></div>
+  <div class="tx rv">
+    <p class="kick">La sala</p>
+    <h2>A cena accanto alla stufa verde.</h2>
+    <p>Pavimento in legno, tovaglie chiare e, al centro, la grande stufa in maiolica: la sala dell'Antica Trattoria ha il calore delle stube trentine. Alle pareti, i vini del Trentino, da scoprire al calice o in degustazione.</p>
+    <div class="wines"><div><b>Teroldego</b><small>Il rosso della Piana Rotaliana</small></div><div><b>Nosiola</b><small>Il bianco autoctono trentino</small></div><div><b>Müller Thurgau</b><small>Fresco, di montagna</small></div><div><b>Marzemino</b><small>Rosso morbido della Vallagarina</small></div></div>
+  </div>
+</section>
+
+<style>
+.rooms{padding:clamp(80px,10vw,130px) 0}
+.rooms .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:38px}
+.rooms .grid img{width:100%;height:100%;object-fit:cover;border-radius:20px;cursor:zoom-in}
+.rooms .g1{grid-column:1/8;grid-row:1/3;aspect-ratio:auto;min-height:420px;max-height:560px}.rooms .g2{grid-column:8/13}.rooms .g3{grid-column:8/11}.rooms .g4{grid-column:11/13}
+.rooms .g2,.rooms .g3,.rooms .g4{aspect-ratio:4/3}.rooms .g3,.rooms .g4{aspect-ratio:auto;min-height:190px}
+.rinfo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);margin-top:46px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.chips span{border:1.5px solid var(--line);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:600}
+.pol{background:var(--g);color:#fff;border-radius:24px;padding:28px}.pol dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0 0 22px}.pol dt{opacity:.7;font-size:14px}.pol dd{margin:0;font-weight:700}
+.pol .btn{width:100%;justify-content:center;margin-top:8px}
+@media(max-width:820px){.rooms .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rooms .g1{grid-column:1/-1;min-height:300px}.rooms .g2{grid-column:1/-1}.rooms .g3,.rooms .g4{grid-column:auto;min-height:160px}.rinfo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rooms wrap" id="camere">
+  <p class="kick">Le camere</p>
+  <h2 class="rv" style="max-width:15ch">Dormire in piazza, svegliarsi con lo strudel.</h2>
+  <div class="grid rv">
+    <img class="g1" src="camera1.jpg" alt="Camera doppia con letti bianchi e testiera rossa" loading="lazy">
+    <img class="g2" src="camera3.jpg" alt="Camera matrimoniale con parquet" loading="lazy">
+    <img class="g3" src="libro.jpg" alt="Un libro e una rosa sul letto" loading="lazy">
+    <img class="g4" src="bagno.jpg" alt="Bagno con piastrelle decorate" loading="lazy">
+  </div>
+  <div class="rinfo">
+    <div class="rv">
+      <p style="font-size:18px;color:var(--mute);margin-top:0">Camere comode, pulite e confortevoli, con aria condizionata, WiFi gratuito, TV a schermo piatto, cassaforte e bagno privato. Alcune hanno il balcone, altre la vista sui tetti del paese. Al mattino, colazione con specialità locali e prodotti su richiesta.</p>
+      <div class="chips" id="rtypes"><span>Matrimoniale con balcone</span><span>Deluxe matrimoniale o doppia</span><span>Doppia con letti singoli</span><span>Tripla Classic</span><span>Tripla Comfort</span><span>Tripla Deluxe</span><span>Singola</span><span>Singola con balcone</span></div>
+      <div class="chips" style="margin-top:22px"><span>🐾 Animali ammessi, gratis</span><span>Deposito sci</span><span>Ascensore</span><span>Servizio in camera</span><span>Camere familiari</span><span>Pranzo al sacco</span></div>
+    </div>
+    <aside class="pol rv">
+      <dl><dt>Check-in</dt><dd>dalle 16:00 alle 21:00</dd><dt>Check-out</dt><dd>dalle 8:00 alle 10:00</dd><dt>Culla</dt><dd>gratis fino a 2 anni</dd><dt>Letto extra</dt><dd>30 € a notte</dd><dt>Parcheggio</dt><dd>pubblico, a pochi passi</dd></dl>
+      <a class="btn b-red" href="https://www.booking.com/hotel/it/antica-trattoria-cles1.it.html">Verifica disponibilità su Booking.com</a>
+      <a class="btn b-o" href="tel:+390463600169">Oppure chiamate: 0463 600169</a>
+    </aside>
+  </div>
+</section>
+
+<style>
+.garden{position:relative;color:#fff;min-height:88vh;display:grid;align-items:center;overflow:hidden}
+.garden>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.garden::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,30,19,.92) 0%,rgba(6,30,19,.6) 45%,rgba(6,30,19,.1) 100%);z-index:1}
+.garden .wrap{position:relative;z-index:2;width:100%}.garden .bx{max-width:560px}.garden p{font-size:18px;opacity:.9}.garden .kick{color:#ffb4bb}
+.uses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}.uses div{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:16px;padding:14px 16px;font-weight:700}.uses small{display:block;font-weight:500;opacity:.8}
+</style>
+<section class="garden" id="giardino">
+  <img src="giardino.jpg" alt="Il giardino interno con ombrelloni, botti e tavoli alti" loading="lazy">
+  <div class="wrap"><div class="bx rv">
+    <p class="kick">Bar, hall e giardino</p>
+    <h2>Un caffè, un aperitivo, una festa.</h2>
+    <p>Nel centro storico di Cles, un bar dove un caffè, un aperitivo o una serata diventano momenti da ricordare. Il giardino interno è pronto per cene all'aperto, compleanni, ricorrenze e buffet di lavoro.</p>
+    <div class="uses"><div>Feste e ricorrenze<small>su misura, con il nostro buffet</small></div><div>Pranzi di lavoro<small>buffet e sale per riunioni</small></div><div>Aperitivo<small>vini del territorio e birra Forst</small></div><div>Cene all'aperto<small>nella bella stagione</small></div></div>
+    <a class="btn b-w" style="margin-top:26px" href="#contatti">Organizza il tuo evento</a>
+  </div></div>
+</section>
+
+<style>
+.rev{padding:clamp(80px,10vw,130px) 0}
+.rev .top{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px);align-items:start}
+.big8{font-family:var(--disp);font-size:clamp(110px,16vw,190px);line-height:.85;color:var(--g2);font-weight:700}
+:root[data-theme=dark] .big8{color:#7fd3a3}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big8{color:#7fd3a3}}
+.bars div{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.4em;align-items:center;gap:12px;padding:8px 0;font-weight:600;font-size:15px}
+.bars .t{height:10px;border-radius:9px;background:var(--line);overflow:hidden}.bars .t i{display:block;height:100%;width:var(--w);border-radius:9px;background:var(--g2);transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.bars .hi i{background:var(--red)}.js .rv:not(.in) .t i{width:0}.bars b{font-family:var(--disp);text-align:right}
+.quotes{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:clamp(18px,4vw,40px);padding:40px clamp(18px,4vw,40px) 10px;scrollbar-width:none;max-width:1320px;margin:0 auto}.quotes::-webkit-scrollbar{display:none}
+.quotes blockquote{flex:0 0 clamp(270px,34vw,400px);scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.quotes p{font-family:var(--disp);font-size:20px;line-height:1.35;margin:0}.quotes cite{font-style:normal;font-weight:700;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.rev .top{grid-template-columns:minmax(0,1fr)}.bars div{grid-template-columns:8em minmax(0,1fr) 2.4em}}
+</style>
+<section class="rev" id="recensioni">
+  <div class="wrap top">
+    <div class="rv"><p class="kick">Dicono di noi</p><div class="big8">8,1</div><p style="font-size:18px;margin:10px 0 0"><b>Ottimo</b> su Booking.com, in base a 503 recensioni. Su Facebook il 96% delle valutazioni è positivo.</p></div>
+    <div class="bars rv" id="bars"><div class="hi"><span>Posizione</span><span class="t"><i style="--w:92%"></i></span><b>9,2</b></div><div class="hi"><span>Staff</span><span class="t"><i style="--w:90%"></i></span><b>9,0</b></div><div class=""><span>Pulizia</span><span class="t"><i style="--w:87%"></i></span><b>8,7</b></div><div class=""><span>Comfort</span><span class="t"><i style="--w:86%"></i></span><b>8,6</b></div><div class=""><span>Qualità-prezzo</span><span class="t"><i style="--w:85%"></i></span><b>8,5</b></div><div class=""><span>Servizi</span><span class="t"><i style="--w:82%"></i></span><b>8,2</b></div></div>
+  </div>
+  <div class="quotes" id="quotes"><blockquote class="rv"><p>«Juri e Max molto disponibili e amichevoli! Si vede che ci mettono il cuore e la passione. A cena abbiamo preso i canederlotti: super buoni!»</p><cite>Joshua · Booking.com</cite></blockquote><blockquote class="rv"><p>«Posizione perfetta, staff gentilissimo. Lo strudel e il succo di mela fanno veramente la differenza.»</p><cite>Marco · Booking.com</cite></blockquote><blockquote class="rv"><p>«La struttura si trova esattamente nella piazza principale: una posizione fantastica e comodissima per muoversi a piedi.»</p><cite>Matteo · Booking.com</cite></blockquote><blockquote class="rv"><p>«Accogliente e centralissima, con diversi parcheggi disponibili a due passi.»</p><cite>Gloria · Booking.com</cite></blockquote><blockquote class="rv"><p>«Colazione ottima e abbondante con servizio al tavolo.»</p><cite>Otello · Booking.com</cite></blockquote><blockquote class="rv"><p>«L'autenticità, con la trattoria (gnocchi eccellenti) e il bar sempre disponibile. L'accoglienza simpatica della squadra.»</p><cite>Ospite dalla Germania · Booking.com</cite></blockquote><blockquote class="rv"><p>«Bella la posizione, la camera pulita e spaziosa e la disponibilità e gentilezza dei gestori.»</p><cite>Labravitu · Booking.com</cite></blockquote></div>
+  <p class="wrap note" style="opacity:.7">Recensioni verificate degli ospiti su Booking.com, consultate a dicembre 2026.</p>
+</section>
+
+<style>
+.val{background:var(--g);color:#fff;padding:clamp(80px,10vw,130px) 0;overflow:hidden}.val .kick{color:#ffb4bb}
+.seas{position:relative;border-radius:28px;overflow:hidden;min-height:520px;display:grid;align-items:end;margin-top:34px;isolation:isolate}
+.seas .bgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s,transform 6s;transform:scale(1.08);z-index:-2}.seas .bgs img.on{opacity:1;transform:scale(1)}
+.seas::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(5,25,16,.95) 0%,rgba(5,25,16,.35) 55%,rgba(5,25,16,.1) 100%)}
+.seas .in{padding:clamp(22px,4vw,48px)}.seas h3{font-size:clamp(30px,4vw,46px)}.seas p{max-width:60ch;opacity:.92;font-size:17px}
+.sbtn{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.sbtn button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid rgba(255,255,255,.45);background:rgba(0,0,0,.2);color:#fff;font:600 15px var(--body);cursor:pointer}
+.sbtn button[aria-pressed=true]{background:#fff;color:var(--g);border-color:#fff}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.pl{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:background .3s,transform .3s}
+.pl:hover{background:rgba(255,255,255,.13);transform:translateY(-3px)}.pl b{font-family:var(--disp);font-size:22px;line-height:1.15;font-weight:600}.pl span{font-size:14.5px;opacity:.82}.pl em{font-style:normal;font-size:12.5px;font-weight:700;color:#ffb4bb}
+.links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:44px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px;border-radius:16px;background:#fff;color:var(--g);text-decoration:none;font-weight:700;font-size:15px;transition:background .3s,color .3s}.links a:hover{background:var(--red);color:#fff}
+.links small{display:block;font-weight:500;font-size:12.5px;opacity:.75}
+@media(max-width:900px){.places{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.links{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){.places,.links{grid-template-columns:minmax(0,1fr)}.seas{min-height:560px}}
+</style>
+<section class="val" id="dintorni">
+  <div class="wrap">
+    <p class="kick">Cles e la Val di Non</p>
+    <h2 class="rv" style="max-width:16ch">Un borgo sopra il lago, una valle di meli.</h2>
+    <p class="rv" style="max-width:62ch;opacity:.85;font-size:18px;margin-top:20px">Cles è il capoluogo della Val di Non: un ampio terrazzo soleggiato che guarda il lago di Santa Giustina, tra palazzi signorili, testimonianze romane e frutteti a perdita d'occhio. Dall'albergo si parte a piedi per il centro, e in pochi minuti d'auto si è tra laghi, canyon e castelli.</p>
+    <div class="seas rv" id="seas">
+      <div class="bgs"><img src="meleti.jpg" alt=""><img src="tovel.jpg" alt=""><img src="tovel2.jpg" alt=""><img src="via.jpg" alt="" class="on"></div>
+      <div class="in"><div class="sbtn" id="sbtn"><button aria-pressed="false" data-i="0">Primavera</button><button aria-pressed="false" data-i="1">Estate</button><button aria-pressed="false" data-i="2">Autunno</button><button aria-pressed="true" data-i="3">Inverno</button></div><h3 id="st">Stufa accesa e mercatini</h3><p id="sp">Le piste della vicina Val di Sole, le ciaspolate, i mercatini di Natale di Trento. E al rientro, canederli in brodo accanto alla stufa.</p></div>
+    </div>
+    <div class="places" id="places"><a class="pl rv" href="https://www.visitvaldinon.it/it/poi/palazzo-assessorile"><em>A piedi</em><b>Palazzo Assessorile</b><span>A due passi, all'inizio di Via Roma. Torre del Duecento, stemma dei Cles in facciata e mostre tutto l'anno.</span></a><a class="pl rv" href="https://it.wikipedia.org/wiki/Tabula_clesiana"><em>A piedi</em><b>Tabula Clesiana</b><span>Copia della tavola di bronzo del 46 d.C. che riconosceva la cittadinanza romana agli Anauni.</span></a><a class="pl rv" href="https://www.visitvaldinon.it/"><em>A piedi</em><b>Santa Maria Assunta</b><span>La chiesa parrocchiale in stile gotico che si affaccia sulla piazza.</span></a><a class="pl rv" href="https://www.visittrentino.info/it/trentino/destinazioni/cles_md_133"><em>Vista dal lago</em><b>Castel Cles</b><span>Il castello sul promontorio, specchiato nel lago. È privato: si ammira da fuori, dalle rive.</span></a><a class="pl rv" href="https://www.visitvaldinon.it/"><em>Sotto il paese</em><b>Lago di Santa Giustina</b><span>Bacino nato con la diga del 1950, alta 152 metri, all'epoca la più alta d'Europa. In canoa è un'esperienza.</span></a><a class="pl rv" href="https://www.visitvaldinon.it/"><em>Circa 5 km</em><b>Forra di Santa Giustina</b><span>Gola scavata dal torrente Noce, tra le bellezze naturali più vicine.</span></a><a class="pl rv" href="https://www.pnab.it/"><em>Circa 15 km</em><b>Lago di Tovel</b><span>Il lago una volta rosso, nel Parco Naturale Adamello Brenta. Acqua turchese e sentieri per tutti.</span></a><a class="pl rv" href="https://www.visitvaldinon.it/"><em>In auto</em><b>Santuario di San Romedio</b><span>Un santuario arroccato su uno sperone di roccia, raggiungibile anche a piedi lungo una forra.</span></a><a class="pl rv" href="https://www.pomaria.org/"><em>Evento</em><b>Pomaria 2026</b><span>La festa della mela e del raccolto: 17 e 18 ottobre 2026 nel borgo di Casez.</span></a></div>
+    <h3 class="rv" style="font-size:clamp(26px,3vw,34px);margin-top:60px">Link utili</h3>
+    <div class="links" id="links"><a class="rv" href="https://www.visitvaldinon.it/"><span>Visit Val di Non<small>Turismo ed eventi</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.comune.cles.tn.it/"><span>Comune di Cles<small>Servizi e notizie</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.trentinotrasporti.it/"><span>Trentino Trasporti<small>Treno Trento–Malè e bus</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.meteotrentino.it/"><span>Meteotrentino<small>Previsioni ufficiali</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.visittrentino.info/"><span>Visit Trentino<small>Idee di viaggio</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.stradadellamela.com/"><span>Strada della Mela<small>Prodotti e cantine</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.pnab.it/"><span>Parco Adamello Brenta<small>Tovel e sentieri</small></span><span aria-hidden="true">↗</span></a><a class="rv" href="https://www.pomaria.org/"><span>Pomaria<small>La festa della mela</small></span><span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+
+<style>
+.contact{padding:clamp(80px,10vw,130px) 0}
+.contact .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px)}
+.ways{display:grid;gap:10px;margin-top:26px}.ways a,.ways div{display:flex;gap:16px;align-items:center;padding:16px 18px;border:1.5px solid var(--line);border-radius:18px;text-decoration:none;background:var(--card)}
+.ways .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--g2);color:#fff;display:grid;place-items:center;font-size:18px}.ways b{display:block;font-size:17px}.ways small{color:var(--mute);font-size:14px}
+form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,38px);display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+form .f{grid-column:1/-1}label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:16px var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}input:focus,select:focus,textarea:focus{outline:0;border-color:var(--g2)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:99px;padding:8px 14px;font-weight:600;cursor:pointer;min-height:44px}.seg input{width:auto;min-height:0;accent-color:var(--red)}
+#ok{display:none;grid-column:1/-1;background:var(--paper2);border-radius:14px;padding:14px;font-size:14.5px}
+.map{margin-top:20px;border-radius:22px;overflow:hidden;position:relative;background:var(--g);color:#fff;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.map svg{position:absolute;inset:0;width:100%;height:100%;opacity:.25}.map>*{position:relative}
+@media(max-width:860px){.contact .g{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact wrap" id="contatti">
+  <div class="g">
+    <div class="rv">
+      <p class="kick">Prenota e contatti</p>
+      <h2>Vi teniamo un posto.</h2>
+      <p style="font-size:18px;color:var(--mute)">Per un tavolo, una camera o una festa in giardino, il modo più veloce è una telefonata. Max, Juri e lo staff vi rispondono volentieri.</p>
+      <div class="ways">
+        <a href="tel:+390463600169"><span class="ic">☏</span><span><b>0463 600169</b><small>Chiamate per tavoli e camere</small></span></a>
+        <a href="mailto:info@anticatrattoriacles.com"><span class="ic">@</span><span><b>info@anticatrattoriacles.com</b><small>Scriveteci per eventi e preventivi</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+Via+Roma+13+Cles"><span class="ic">⌖</span><span><b>Via Roma 13, 38023 Cles (TN)</b><small>Apri in Google Maps</small></span></a>
+      </div>
+      <div class="map"><svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 C80 60 120 100 200 70 S320 40 400 60" stroke="#fff" fill="none" stroke-width="1.5"/><path d="M0 110 C90 85 140 115 220 92 S330 70 400 84" stroke="#fff" fill="none"/><path d="M0 30 C60 20 150 50 230 25 S350 10 400 20" stroke="#fff" fill="none"/></svg>
+        <span style="font-size:14.5px;max-width:34ch">La piazza è chiusa al traffico: parcheggio pubblico a circa 200 metri. Stazione Cles Polo Scolastico (ferrovia Trento–Malè) a 500 m a piedi.</span>
+        <a class="btn b-w" href="https://www.google.com/maps/dir/?api=1&destination=46.365102,11.033252">Indicazioni</a></div>
+    </div>
+    <form id="fm" class="rv" novalidate>
+      <div class="f seg" role="radiogroup" aria-label="Cosa desiderate"><label><input type="radio" name="t" value="un tavolo" checked> Tavolo</label><label><input type="radio" name="t" value="una camera"> Camera</label><label><input type="radio" name="t" value="un evento"> Evento</label></div>
+      <label>Nome<input id="nm" autocomplete="name" required></label>
+      <label>Telefono<input id="ph" type="tel" autocomplete="tel"></label>
+      <label>Data<input id="dt" type="date"></label>
+      <label>Persone<select id="pp"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7-10</option><option>più di 10</option></select></label>
+      <label class="f">Messaggio<textarea id="ms" placeholder="Orario, intolleranze, occasione speciale…"></textarea></label>
+      <button class="btn b-red f" type="submit" style="justify-content:center">Prepara la richiesta via email</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#08241a;color:#d9e3dc;padding:70px 0 120px}
+footer .g{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));gap:30px}footer h4{margin:0 0 12px;color:#fff;font-size:15px}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}footer p,footer li{font-size:14.5px;margin:0 0 6px}footer ul{list-style:none;margin:0;padding:0}
+footer .bt{border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;opacity:.75}
+@media(max-width:820px){footer .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .g>div:first-child{grid-column:1/-1}}
+.bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:40;display:none;grid-template-columns:repeat(4,minmax(0,1fr));background:rgba(9,40,26,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:20px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .5s cubic-bezier(.2,.8,.2,1);padding-bottom:max(6px,env(safe-area-inset-bottom))}
+.js .bar{transform:translateY(130%)}.js .bar.on{transform:none}.bar a{display:grid;justify-items:center;gap:2px;color:#fff;text-decoration:none;font-size:11.5px;font-weight:700;padding:8px 2px;border-radius:14px;min-height:48px}.bar a span{font-size:18px;line-height:1}.bar a.p{background:var(--red)}
+@media(max-width:940px){.bar{display:grid}}@media(max-width:940px){html:not(.js) .doors{padding-bottom:96px}}footer li a{overflow-wrap:anywhere}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,15,10,.94);display:none;place-items:center;padding:20px}.lb.o{display:grid}.lb img{max-height:86vh;border-radius:16px;width:auto}.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--g);font-size:22px;cursor:pointer}
+.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:var(--disp);font-size:20px;margin:0;padding:0 20px}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="g">
+      <div><img src="logo-white.png" alt="Antica Trattoria" width="200" height="132" style="width:170px;height:auto;margin-bottom:16px" loading="lazy"><p>Ristorante · Albergo · Bar<br>Via Roma 13, 38023 Cles (TN), Val di Non</p></div>
+      <div><h4>Contatti</h4><ul><li><a href="tel:+390463600169">0463 600169</a></li><li><a href="mailto:info@anticatrattoriacles.com">info@anticatrattoriacles.com</a></li></ul></div>
+      <div><h4>Seguiteci</h4><ul><li><a href="https://www.instagram.com/antica_trattoria_cles/">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=100063597878916">Facebook</a></li><li><a href="https://www.booking.com/hotel/it/antica-trattoria-cles1.it.html">Booking.com</a></li></ul></div>
+      <div><h4>Sito</h4><ul><li><a href="#cucina">Cucina</a></li><li><a href="#camere">Camere</a></li><li><a href="#dintorni">Val di Non</a></li></ul></div>
+    </div>
+    <div class="bt"><span>CIN IT022062A1XF6D3KGD · Licenza 15847</span><span>Foto: Antica Trattoria · Paesaggi su Unsplash di Mulberry, Monica Garniga, Emin Huric</span></div>
+  </div>
+</footer>
+<nav class="bar" id="bar" aria-label="Azioni rapide"><a href="tel:+390463600169"><span>☏</span>Chiama</a><a href="#menu"><span>☰</span>Cucina</a><a href="#camere"><span>⌂</span>Camere</a><a class="p" href="#contatti"><span>✓</span>Prenota</a></nav>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ingrandita"><button id="lbx" aria-label="Chiudi">×</button><img id="lbi" alt=""><p id="lbp"></p></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const dishes=[["scampi","Spaghetti con scampi","Dal menù di pesce del fine settimana"],["tartare","Tartare di manzo","Con pane tostato e funghi"],["gamberi","Spaghetti con gamberi e calamari",""],["brasato","Brasato con purè e spinaci",""],["scoglio","Spaghetti allo scoglio","Cozze, vongole e scampi"],["carpaccio","Carpaccio con funghi",""],["astice","Astice","Per le occasioni speciali"],["carni","Il gran piatto di carni",""],["cozze","Cozze in bianco","Con crostini"]];
+const rail=$('#rail');const step=()=>rail.querySelector('figure').getBoundingClientRect().width+16;
+$('#pv').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});$('#nx').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('#nx').click();if(e.key==='ArrowLeft')$('#pv').click()});rail.tabIndex=0;
+
+const pil=[["Tradizione","Canederli, polenta di Storo, stinco al forno con crauti, gulash, strudel di mele fatto in casa: i piatti con cui si cresce in valle.","Il classico: canederli in brodo o al burro e salvia"],["Stagioni","In primavera tarassaco, asparagi e aglio orsino; in autunno porcini e funghi di bosco; d'inverno selvaggina e piatti caldi.","La carta segue quello che offre il territorio"],["Malga e valle","Speck, mortandela, Trentingrana, Casolet e formaggi di malga, con la mela della Val di Non anche nei piatti salati.","Il sapore del territorio"],["Fuori menù","Nei fine settimana menù di pesce e di carne: spaghetti allo scoglio, tartare, tagliata di manzo. E menù speciali per Natale e Pasqua.","Da chiedere al tavolo o al telefono"]];
+$('#pil').innerHTML=pil.map((p,i)=>`<div class="rv"><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p><small>${esc(p[2])}</small></div>`).join('');
+
+$('#rtypes').innerHTML=["Matrimoniale con balcone","Deluxe matrimoniale o doppia","Doppia con letti singoli","Tripla Classic","Tripla Comfort","Tripla Deluxe","Singola","Singola con balcone"].map(t=>`<span>${esc(t)}</span>`).join('');
+
+const scores=[["Posizione",9.2,1],["Staff",9.0,1],["Pulizia",8.7],["Comfort",8.6],["Qualità-prezzo",8.5],["Servizi",8.2]];
+$('#bars').innerHTML=scores.map(([l,v,h])=>`<div class="${h?'hi':''}"><span>${esc(l)}</span><span class="t"><i style="--w:${v*10}%"></i></span><b>${String(v.toFixed(1)).replace('.',',')}</b></div>`).join('');
+const quotes=[["Juri e Max molto disponibili e amichevoli! Si vede che ci mettono il cuore e la passione. A cena abbiamo preso i canederlotti: super buoni!","Joshua"],["Posizione perfetta, staff gentilissimo. Lo strudel e il succo di mela fanno veramente la differenza.","Marco"],["La struttura si trova esattamente nella piazza principale: una posizione fantastica e comodissima per muoversi a piedi.","Matteo"],["Accogliente e centralissima, con diversi parcheggi disponibili a due passi.","Gloria"],["Colazione ottima e abbondante con servizio al tavolo.","Otello"],["L'autenticità, con la trattoria (gnocchi eccellenti) e il bar sempre disponibile. L'accoglienza simpatica della squadra.","Ospite dalla Germania"],["Bella la posizione, la camera pulita e spaziosa e la disponibilità e gentilezza dei gestori.","Labravitu"]];
+$('#quotes').innerHTML=quotes.map(([q,a])=>`<blockquote class="rv"><p>«${esc(q)}»</p><cite>${esc(a)} · Booking.com</cite></blockquote>`).join('');
+
+const seasons=[["Primavera","Quando fioriscono i meli","Tra aprile e maggio la valle si copre di fiori bianchi e rosa. È il momento di camminare tra i frutteti, scoprire il tarassaco e l'aglio orsino nei piatti e salire al santuario di San Romedio."],["Estate","Laghi, canyon e cene in giardino","Il lago di Tovel, a circa 15 km, nel Parco Naturale Adamello Brenta. Le passerelle del Canyon Rio Sass a Fondo, il lago di Santa Giustina in canoa. La sera, aperitivo nel nostro giardino."],["Autunno","Il tempo della raccolta","Ottobre è il mese delle mele: Pomaria, la festa del raccolto, torna il 17 e 18 ottobre 2026 a Casez. Boschi rossi, castelli e menù con funghi e selvaggina."],["Inverno","Stufa accesa e mercatini","Le piste della vicina Val di Sole, le ciaspolate, i mercatini di Natale di Trento. E al rientro, canederli in brodo accanto alla stufa."]];
+const imgs=[...document.querySelectorAll('#seas .bgs img')];
+const setS=i=>{imgs.forEach((im,j)=>im.classList.toggle('on',j===i));$('#st').textContent=seasons[i][1];$('#sp').textContent=seasons[i][2];document.querySelectorAll('#sbtn button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
+$('#sbtn').innerHTML=seasons.map((s,i)=>`<button aria-pressed="${i===0}" data-i="${i}">${esc(s[0])}</button>`).join('');
+$('#sbtn').addEventListener('click',e=>{const b=e.target.closest('button');if(b){setS(+b.dataset.i);clearInterval(auto)}});
+const m=new Date().getMonth();let cur=m>=2&&m<=4?0:m>=5&&m<=7?1:m>=8&&m<=10?2:3;setS(cur);
+let auto=setInterval(()=>{if(document.hidden)return;cur=(cur+1)%4;setS(cur)},7000);
+
+const places=[["Palazzo Assessorile","A due passi, all'inizio di Via Roma. Torre del Duecento, stemma dei Cles in facciata e mostre tutto l'anno.","A piedi","https://www.visitvaldinon.it/it/poi/palazzo-assessorile"],["Tabula Clesiana","Copia della tavola di bronzo del 46 d.C. che riconosceva la cittadinanza romana agli Anauni.","A piedi","https://it.wikipedia.org/wiki/Tabula_clesiana"],["Santa Maria Assunta","La chiesa parrocchiale in stile gotico che si affaccia sulla piazza.","A piedi","https://www.visitvaldinon.it/"],["Castel Cles","Il castello sul promontorio, specchiato nel lago. È privato: si ammira da fuori, dalle rive.","Vista dal lago","https://www.visittrentino.info/it/trentino/destinazioni/cles_md_133"],["Lago di Santa Giustina","Bacino nato con la diga del 1950, alta 152 metri, all'epoca la più alta d'Europa. In canoa è un'esperienza.","Sotto il paese","https://www.visitvaldinon.it/"],["Forra di Santa Giustina","Gola scavata dal torrente Noce, tra le bellezze naturali più vicine.","Circa 5 km","https://www.visitvaldinon.it/"],["Lago di Tovel","Il lago una volta rosso, nel Parco Naturale Adamello Brenta. Acqua turchese e sentieri per tutti.","Circa 15 km","https://www.pnab.it/"],["Santuario di San Romedio","Un santuario arroccato su uno sperone di roccia, raggiungibile anche a piedi lungo una forra.","In auto","https://www.visitvaldinon.it/"],["Pomaria 2026","La festa della mela e del raccolto: 17 e 18 ottobre 2026 nel borgo di Casez.","Evento","https://www.pomaria.org/"]];
+$('#places').innerHTML=places.map(p=>`<a class="pl rv" href="${p[3]}"><em>${esc(p[2])}</em><b>${esc(p[0])}</b><span>${esc(p[1])}</span></a>`).join('');
+const links=[["Visit Val di Non","Turismo ed eventi","https://www.visitvaldinon.it/"],["Comune di Cles","Servizi e notizie","https://www.comune.cles.tn.it/"],["Trentino Trasporti","Treno Trento–Malè e bus","https://www.trentinotrasporti.it/"],["Meteotrentino","Previsioni ufficiali","https://www.meteotrentino.it/"],["Visit Trentino","Idee di viaggio","https://www.visittrentino.info/"],["Strada della Mela","Prodotti e cantine","https://www.stradadellamela.com/"],["Parco Adamello Brenta","Tovel e sentieri","https://www.pnab.it/"],["Pomaria","La festa della mela","https://www.pomaria.org/"]];
+$('#links').innerHTML=links.map(l=>`<a class="rv" href="${l[2]}"><span>${esc(l[0])}<small>${esc(l[1])}</small></span><span aria-hidden="true">↗</span></a>`).join('');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const nav=$('#nav'),bar=$('#bar'),pxImg=$('#px');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('s',y>40);bar.classList.toggle('on',y>innerHeight*.6);
+ if(pxImg&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const r=pxImg.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){pxImg.style.transform=`translateY(${(r.top/innerHeight-.5)*-14}%)`}}};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const sheet=$('#sheet');const tog=o=>{sheet.classList.toggle('o',o);sheet.setAttribute('aria-hidden',!o)};
+$('#burg').onclick=e=>{e.preventDefault();tog(true)};$('#close').onclick=e=>{e.preventDefault();tog(false)};sheet.querySelectorAll('a').forEach(a=>a.onclick=()=>tog(false));
+
+const lb=$('#lb');const openLb=(src,cap)=>{$('#lbi').src=src;$('#lbi').alt=cap;$('#lbp').textContent=cap;lb.classList.add('o')};
+rail.addEventListener('click',e=>{const f=e.target.closest('figure');if(f)openLb(f.querySelector('img').src,f.dataset.cap)});
+document.querySelectorAll('.rooms .grid img').forEach(i=>i.onclick=()=>openLb(i.src,i.alt));
+$('#lbx').onclick=()=>lb.classList.remove('o');lb.onclick=e=>{if(e.target===lb)lb.classList.remove('o')};
+addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('o');tog(false)}});
+
+$('#fm').addEventListener('submit',e=>{e.preventDefault();const t=document.querySelector('input[name=t]:checked').value;const nm=$('#nm').value.trim();
+ if(!nm){$('#nm').focus();$('#nm').style.borderColor='var(--red)';return}
+ const d=$('#dt').value?new Date($('#dt').value+'T12:00').toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}):'da concordare';
+ const body=`Buongiorno,\nvorrei prenotare ${t}.\nData: ${d}\nPersone: ${$('#pp').value}\nNome: ${nm}\nTelefono: ${$('#ph').value||'-'}\n\n${$('#ms').value}`;
+ const href=`mailto:info@anticatrattoriacles.com?subject=${encodeURIComponent('Richiesta: '+t)}&body=${encodeURIComponent(body)}`;
+ const ok=$('#ok');ok.style.display='block';ok.innerHTML=`Richiesta pronta. <a href="${href}" style="font-weight:700;color:var(--red)">Apritela nella vostra email</a> per inviarla, oppure chiamate lo <a href="tel:+390463600169" style="font-weight:700">0463 600169</a>. La prenotazione è confermata solo dopo la risposta della trattoria.`;
+});
+}
+</script>
+</body>
+</html>
